@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.1](https://github.com/antiguru/rahmen/compare/rahmen-v0.4.0...rahmen-v0.4.1) - 2026-12-18
+
+### Other
+
+- Bump ctrlc from 3.5.2 to 3.5.3 ([#80](https://github.com/antiguru/rahmen/pull/80))
+- Bump regex from 1.13.1 to 1.13.2 ([#79](https://github.com/antiguru/rahmen/pull/79))
+- Bump harfrust from 0.16.0 to 0.16.1 ([#78](https://github.com/antiguru/rahmen/pull/78))
+- Bump clap from 4.6.7 to 4.6.9 ([#77](https://github.com/antiguru/rahmen/pull/77))
+- Bump env_logger from 0.11.11 to 0.11.12 ([#76](https://github.com/antiguru/rahmen/pull/76))
+- Pin the Rust toolchain in CI and release-plz ([#75](https://github.com/antiguru/rahmen/pull/75))
+- Bump timely from 0.31.0 to 0.32.0 ([#72](https://github.com/antiguru/rahmen/pull/72))
+- Bump harfrust from 0.15.0 to 0.16.0 ([#73](https://github.com/antiguru/rahmen/pull/73))
+- Prepare images in the framebuffer's layout in the background loader ([#69](https://github.com/antiguru/rahmen/pull/69))
+- Drop package.homepage, which duplicates repository ([#74](https://github.com/antiguru/rahmen/pull/74))
+- Bump log from 0.4.34 to 0.4.35 ([#71](https://github.com/antiguru/rahmen/pull/71))
+- Write framebuffer pixels directly in the device's layout ([#68](https://github.com/antiguru/rahmen/pull/68))
+
 ## [0.4.0](https://github.com/antiguru/rahmen/compare/rahmen-v0.3.0...rahmen-v0.4.0) - 2026-10-26
 
 ### Added
